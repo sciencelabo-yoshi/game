@@ -1,0 +1,714 @@
+[
+  {
+    "id": 0,
+    "name": "近鉄奈良",
+    "lon": 135.827636444722,
+    "lat": 34.6841364794444,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%BF%91%E9%89%84%E5%A5%88%E8%89%AF%E9%A7%85",
+    "note": "国土地理院地名検索：近鉄奈良駅"
+  },
+  {
+    "id": 1,
+    "name": "東大寺",
+    "lon": 135.839858638889,
+    "lat": 34.6882234166667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E5%A4%A7%E5%AF%BA",
+    "note": "国土地理院地名検索：東大寺"
+  },
+  {
+    "id": 2,
+    "name": "春日大社",
+    "lon": 135.848678805556,
+    "lat": 34.6814612222222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%98%A5%E6%97%A5%E5%A4%A7%E7%A4%BE",
+    "note": "国土地理院地名検索：春日大社"
+  },
+  {
+    "id": 3,
+    "name": "若草山",
+    "lon": 135.854361,
+    "lat": 34.6911707680059,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%8B%A5%E8%8D%89%E5%B1%B1",
+    "note": "国土地理院地名検索：若草山"
+  },
+  {
+    "id": 4,
+    "name": "平城宮跡",
+    "lon": 135.795340920833,
+    "lat": 34.6931621291667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B9%B3%E5%9F%8E%E5%AE%AE%E8%B7%A1%EF%BC%88%E7%89%B9%EF%BC%89",
+    "note": "国土地理院地名検索：平城宮跡（特）"
+  },
+  {
+    "id": 5,
+    "name": "唐招提寺",
+    "lon": 135.785879277778,
+    "lat": 34.6753992222222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%94%90%E6%8B%9B%E6%8F%90%E5%AF%BA%E6%97%A7%E5%A2%83%E5%86%85",
+    "note": "国土地理院地名検索：唐招提寺旧境内"
+  },
+  {
+    "id": 6,
+    "name": "薬師寺",
+    "lon": 135.785071472222,
+    "lat": 34.6683840833333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%96%AC%E5%B8%AB%E5%AF%BA%E6%97%A7%E5%A2%83%E5%86%85",
+    "note": "国土地理院地名検索：薬師寺旧境内"
+  },
+  {
+    "id": 7,
+    "name": "法隆寺",
+    "lon": 135.734080983889,
+    "lat": 34.6162763575,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B3%95%E9%9A%86%E5%AF%BA",
+    "note": "国土地理院地名検索：法隆寺"
+  },
+  {
+    "id": 8,
+    "name": "王寺",
+    "lon": 135.703599583333,
+    "lat": 34.5974851388889,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%8E%8B%E5%AF%BA%E9%A7%85",
+    "note": "国土地理院地名検索：王寺駅"
+  },
+  {
+    "id": 9,
+    "name": "信貴山",
+    "lon": 135.668319,
+    "lat": 34.6127347683123,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%BF%A1%E8%B2%B4%E5%B1%B1",
+    "note": "国土地理院地名検索：信貴山"
+  },
+  {
+    "id": 10,
+    "name": "天理",
+    "lon": 135.82930514,
+    "lat": 34.6027489205556,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A9%E7%90%86%E9%A7%85",
+    "note": "国土地理院地名検索：天理駅"
+  },
+  {
+    "id": 11,
+    "name": "大神神社",
+    "lon": 135.853191694444,
+    "lat": 34.5288381666667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E7%A5%9E%E7%A5%9E%E7%A4%BE",
+    "note": "国土地理院地名検索：大神神社"
+  },
+  {
+    "id": 12,
+    "name": "橿原神宮",
+    "lon": 135.783448833333,
+    "lat": 34.4885172222222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%A9%BF%E5%8E%9F%E7%A5%9E%E5%AE%AE",
+    "note": "国土地理院地名検索：橿原神宮"
+  },
+  {
+    "id": 13,
+    "name": "石舞台古墳",
+    "lon": 135.826435444444,
+    "lat": 34.4668513611111,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%9F%B3%E8%88%9E%E5%8F%B0%E5%8F%A4%E5%A2%B3%EF%BC%88%E7%89%B9%EF%BC%89",
+    "note": "国土地理院地名検索：石舞台古墳（特）"
+  },
+  {
+    "id": 14,
+    "name": "長谷寺",
+    "lon": 135.906756027778,
+    "lat": 34.5375023611111,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%95%B7%E8%B0%B7%E5%AF%BA",
+    "note": "国土地理院地名検索：長谷寺"
+  },
+  {
+    "id": 15,
+    "name": "吉野山",
+    "lon": 135.859392170888,
+    "lat": 34.3595400455396,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E5%AD%97%E5%90%89%E9%87%8E%E5%B1%B1",
+    "note": "国土地理院地名検索：大字吉野山"
+  },
+  {
+    "id": 16,
+    "name": "金峯山寺",
+    "lon": 135.856286666667,
+    "lat": 34.3683316666667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%87%91%E5%B3%AF%E5%B1%B1%E5%AF%BA",
+    "note": "国土地理院地名検索：金峯山寺"
+  },
+  {
+    "id": 17,
+    "name": "洞川温泉",
+    "lon": 135.917709,
+    "lat": 34.248337,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A5%88%E8%89%AF%E7%9C%8C%E5%A4%A9%E5%B7%9D%E6%9D%91%E6%B4%9E%E5%B7%9D",
+    "note": "国土地理院地名検索：奈良県天川村洞川"
+  },
+  {
+    "id": 18,
+    "name": "みたらい渓谷",
+    "lon": 135.8750743,
+    "lat": 34.234824,
+    "source": "https://www.visitnara.jp/venues/A00538/",
+    "note": "公式観光サイトの地図中心"
+  },
+  {
+    "id": 19,
+    "name": "谷瀬の吊り橋",
+    "lon": 135.762886899722,
+    "lat": 34.1034188125,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%B0%B7%E7%80%AC%E3%81%AE%E5%90%8A%E3%82%8A%E6%A9%8B",
+    "note": "国土地理院地名検索：谷瀬の吊り橋"
+  },
+  {
+    "id": 20,
+    "name": "生駒",
+    "lon": 135.697920606111,
+    "lat": 34.6930543808333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%94%9F%E9%A7%92%E9%A7%85",
+    "note": "国土地理院地名検索：生駒駅"
+  },
+  {
+    "id": 21,
+    "name": "平群",
+    "lon": 135.704539469444,
+    "lat": 34.6293264183333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B9%B3%E7%BE%A4%E9%A7%85",
+    "note": "国土地理院地名検索：平群駅"
+  },
+  {
+    "id": 22,
+    "name": "三郷",
+    "lon": 135.687881899722,
+    "lat": 34.5907766130556,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E9%83%B7%E9%A7%85",
+    "note": "国土地理院地名検索：三郷駅"
+  },
+  {
+    "id": 23,
+    "name": "法隆寺駅",
+    "lon": 135.738931901111,
+    "lat": 34.6014004308333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B3%95%E9%9A%86%E5%AF%BA%E9%A7%85",
+    "note": "国土地理院地名検索：法隆寺駅"
+  },
+  {
+    "id": 24,
+    "name": "大和西大寺",
+    "lon": 135.7829834825,
+    "lat": 34.6935795391667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E5%92%8C%E8%A5%BF%E5%A4%A7%E5%AF%BA%E9%A7%85",
+    "note": "国土地理院地名検索：大和西大寺駅"
+  },
+  {
+    "id": 25,
+    "name": "近鉄郡山",
+    "lon": 135.780776472222,
+    "lat": 34.6462123333333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%BF%91%E9%89%84%E9%83%A1%E5%B1%B1%E9%A7%85",
+    "note": "国土地理院地名検索：近鉄郡山駅"
+  },
+  {
+    "id": 26,
+    "name": "JR奈良",
+    "lon": 135.819066933333,
+    "lat": 34.6807576258333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A5%88%E8%89%AF%E9%A7%85",
+    "note": "国土地理院地名検索：奈良駅"
+  },
+  {
+    "id": 27,
+    "name": "JR郡山",
+    "lon": 135.790315777778,
+    "lat": 34.6480723333333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%83%A1%E5%B1%B1%E9%A7%85",
+    "note": "国土地理院地名検索：郡山駅"
+  },
+  {
+    "id": 28,
+    "name": "平端",
+    "lon": 135.782972330556,
+    "lat": 34.6070523525,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B9%B3%E7%AB%AF%E9%A7%85",
+    "note": "国土地理院地名検索：平端駅"
+  },
+  {
+    "id": 29,
+    "name": "結崎",
+    "lon": 135.784877305556,
+    "lat": 34.5846192222222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%B5%90%E5%B4%8E%E9%A7%85",
+    "note": "国土地理院地名検索：結崎駅"
+  },
+  {
+    "id": 30,
+    "name": "石見",
+    "lon": 135.785961874444,
+    "lat": 34.5714691913889,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%9F%B3%E8%A6%8B%E9%A7%85",
+    "note": "国土地理院地名検索：石見駅"
+  },
+  {
+    "id": 31,
+    "name": "田原本",
+    "lon": 135.788109841667,
+    "lat": 34.5528265977778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%94%B0%E5%8E%9F%E6%9C%AC%E9%A7%85",
+    "note": "国土地理院地名検索：田原本駅"
+  },
+  {
+    "id": 32,
+    "name": "大和八木",
+    "lon": 135.792096360833,
+    "lat": 34.5130298697222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E5%92%8C%E5%85%AB%E6%9C%A8%E9%A7%85",
+    "note": "国土地理院地名検索：大和八木駅"
+  },
+  {
+    "id": 33,
+    "name": "橿原神宮前",
+    "lon": 135.793425967778,
+    "lat": 34.4833896730556,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%A9%BF%E5%8E%9F%E7%A5%9E%E5%AE%AE%E5%89%8D%E9%A7%85",
+    "note": "国土地理院地名検索：橿原神宮前駅"
+  },
+  {
+    "id": 34,
+    "name": "飛鳥",
+    "lon": 135.7961816825,
+    "lat": 34.4650052733333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%A3%9B%E9%B3%A5%E9%A7%85",
+    "note": "国土地理院地名検索：飛鳥駅"
+  },
+  {
+    "id": 35,
+    "name": "壺阪山",
+    "lon": 135.794962068889,
+    "lat": 34.4496324725,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A3%B7%E9%98%AA%E5%B1%B1%E9%A7%85",
+    "note": "国土地理院地名検索：壷阪山駅"
+  },
+  {
+    "id": 36,
+    "name": "吉野口",
+    "lon": 135.750777645278,
+    "lat": 34.4207159738889,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%90%89%E9%87%8E%E5%8F%A3%E9%A7%85",
+    "note": "国土地理院地名検索：吉野口駅"
+  },
+  {
+    "id": 37,
+    "name": "下市口",
+    "lon": 135.786749381111,
+    "lat": 34.384343545,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%8B%E5%B8%82%E5%8F%A3%E9%A7%85",
+    "note": "国土地理院地名検索：下市口駅"
+  },
+  {
+    "id": 38,
+    "name": "吉野",
+    "lon": 135.851452875,
+    "lat": 34.3771750797222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%90%89%E9%87%8E%E9%A7%85",
+    "note": "国土地理院地名検索：吉野駅"
+  },
+  {
+    "id": 39,
+    "name": "近鉄下田",
+    "lon": 135.704212188611,
+    "lat": 34.5413029347222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%BF%91%E9%89%84%E4%B8%8B%E7%94%B0%E9%A7%85",
+    "note": "国土地理院地名検索：近鉄下田駅"
+  },
+  {
+    "id": 40,
+    "name": "大和高田",
+    "lon": 135.742295349167,
+    "lat": 34.5225622038889,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E5%92%8C%E9%AB%98%E7%94%B0%E9%A7%85",
+    "note": "国土地理院地名検索：大和高田駅"
+  },
+  {
+    "id": 41,
+    "name": "桜井",
+    "lon": 135.845926293889,
+    "lat": 34.5149695052778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%A1%9C%E4%BA%95%E9%A7%85",
+    "note": "国土地理院地名検索：桜井駅"
+  },
+  {
+    "id": 42,
+    "name": "榛原",
+    "lon": 135.954605583333,
+    "lat": 34.5298250277778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%A6%9B%E5%8E%9F%E9%A7%85",
+    "note": "国土地理院地名検索：榛原駅"
+  },
+  {
+    "id": 43,
+    "name": "尺土",
+    "lon": 135.720777511389,
+    "lat": 34.5084660852778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B0%BA%E5%9C%9F%E9%A7%85",
+    "note": "国土地理院地名検索：尺土駅"
+  },
+  {
+    "id": 44,
+    "name": "高田市",
+    "lon": 135.742820444444,
+    "lat": 34.5066489166667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%AB%98%E7%94%B0%E5%B8%82%E9%A7%85",
+    "note": "国土地理院地名検索：高田市駅"
+  },
+  {
+    "id": 45,
+    "name": "近鉄御所",
+    "lon": 135.729140781944,
+    "lat": 34.4647110027778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%BF%91%E9%89%84%E5%BE%A1%E6%89%80%E9%A7%85",
+    "note": "国土地理院地名検索：近鉄御所駅"
+  },
+  {
+    "id": 46,
+    "name": "JR香芝",
+    "lon": 135.705633759444,
+    "lat": 34.5437377097222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%A6%99%E8%8A%9D%E9%A7%85",
+    "note": "国土地理院地名検索：香芝駅"
+  },
+  {
+    "id": 47,
+    "name": "JR高田",
+    "lon": 135.744853019722,
+    "lat": 34.5164376552778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%AB%98%E7%94%B0%E9%A7%85",
+    "note": "国土地理院地名検索：高田駅"
+  },
+  {
+    "id": 48,
+    "name": "大和新庄",
+    "lon": 135.732747371667,
+    "lat": 34.4890233611111,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E5%92%8C%E6%96%B0%E5%BA%84%E9%A7%85",
+    "note": "国土地理院地名検索：大和新庄駅"
+  },
+  {
+    "id": 49,
+    "name": "JR御所",
+    "lon": 135.733991154722,
+    "lat": 34.4652154563889,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BE%A1%E6%89%80%E9%A7%85",
+    "note": "国土地理院地名検索：御所駅"
+  },
+  {
+    "id": 50,
+    "name": "五条",
+    "lon": 135.698693931944,
+    "lat": 34.3556456455556,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%BA%94%E6%9D%A1%E9%A7%85",
+    "note": "国土地理院地名検索：五条駅"
+  },
+  {
+    "id": 51,
+    "name": "池部",
+    "lon": 135.737181033611,
+    "lat": 34.5790446188889,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%B1%A0%E9%83%A8%E9%A7%85",
+    "note": "国土地理院地名検索：池部駅"
+  },
+  {
+    "id": 52,
+    "name": "箸尾",
+    "lon": 135.751294346111,
+    "lat": 34.5719371897222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%AE%B8%E5%B0%BE%E9%A7%85",
+    "note": "国土地理院地名検索：箸尾駅"
+  },
+  {
+    "id": 53,
+    "name": "西田原本",
+    "lon": 135.786217957222,
+    "lat": 34.5535518588889,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%A5%BF%E7%94%B0%E5%8E%9F%E6%9C%AC%E9%A7%85",
+    "note": "国土地理院地名検索：西田原本駅"
+  },
+  {
+    "id": 54,
+    "name": "新王寺",
+    "lon": 135.704567141111,
+    "lat": 34.5998136683333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E7%8E%8B%E5%AF%BA%E9%A7%85",
+    "note": "国土地理院地名検索：新王寺駅"
+  },
+  {
+    "id": 55,
+    "name": "学研奈良登美ヶ丘",
+    "lon": 135.752289810278,
+    "lat": 34.7313794766667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%AD%A6%E7%A0%94%E5%A5%88%E8%89%AF%E7%99%BB%E7%BE%8E%E3%82%B1%E4%B8%98%E9%A7%85",
+    "note": "国土地理院地名検索：学研奈良登美ケ丘駅"
+  },
+  {
+    "id": 56,
+    "name": "高の原",
+    "lon": 135.791834,
+    "lat": 34.7234839722222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%AB%98%E3%81%AE%E5%8E%9F%E9%A7%85",
+    "note": "国土地理院地名検索：高の原駅"
+  },
+  {
+    "id": 57,
+    "name": "近鉄新庄",
+    "lon": 135.727427790278,
+    "lat": 34.4891774452778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%BF%91%E9%89%84%E6%96%B0%E5%BA%84%E9%A7%85",
+    "note": "国土地理院地名検索：近鉄新庄駅"
+  },
+  {
+    "id": 58,
+    "name": "三輪",
+    "lon": 135.848573151667,
+    "lat": 34.5273464377778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%89%E8%BC%AA%E9%A7%85",
+    "note": "国土地理院地名検索：三輪駅"
+  },
+  {
+    "id": 59,
+    "name": "山添バス拠点",
+    "lon": 136.0434719,
+    "lat": 34.68087155,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B1%B1%E6%B7%BB%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：山添村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 60,
+    "name": "安堵バス拠点",
+    "lon": 135.7567541,
+    "lat": 34.60646697,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%AE%89%E5%A0%B5%E7%94%BA%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：安堵町役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 61,
+    "name": "上牧バス拠点",
+    "lon": 135.7166667,
+    "lat": 34.56277778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%8A%E7%89%A7%E7%94%BA%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：上牧町役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 62,
+    "name": "曽爾バス拠点",
+    "lon": 136.1246942,
+    "lat": 34.51068567,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9B%BD%E7%88%BE%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：曽爾村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 63,
+    "name": "御杖バス拠点",
+    "lon": 136.16590257,
+    "lat": 34.48802931,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%BE%A1%E6%9D%96%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：御杖村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 64,
+    "name": "下市バス拠点",
+    "lon": 135.79183419,
+    "lat": 34.36093828,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%8B%E5%B8%82%E7%94%BA%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：下市町役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 65,
+    "name": "黒滝バス拠点",
+    "lon": 135.8522222,
+    "lat": 34.30916667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%BB%92%E6%BB%9D%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：黒滝村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 66,
+    "name": "天川バス拠点",
+    "lon": 135.8552778,
+    "lat": 34.24194444,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A9%E5%B7%9D%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：天川村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 67,
+    "name": "野迫川バス拠点",
+    "lon": 135.6330542,
+    "lat": 34.16617703,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%87%8E%E8%BF%AB%E5%B7%9D%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：野迫川村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 68,
+    "name": "十津川バス拠点",
+    "lon": 135.7925,
+    "lat": 33.98861111,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%8D%81%E6%B4%A5%E5%B7%9D%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：十津川村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 69,
+    "name": "下北山バス拠点",
+    "lon": 135.9552778,
+    "lat": 34.005,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%8B%E5%8C%97%E5%B1%B1%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：下北山村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 70,
+    "name": "上北山バス拠点",
+    "lon": 136.00012808,
+    "lat": 34.13430994,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%B8%8A%E5%8C%97%E5%B1%B1%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：上北山村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 71,
+    "name": "川上バス拠点",
+    "lon": 135.9544444,
+    "lat": 34.33833333,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%B7%9D%E4%B8%8A%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：川上村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 72,
+    "name": "東吉野バス拠点",
+    "lon": 135.9682996,
+    "lat": 34.40347376,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E5%90%89%E9%87%8E%E6%9D%91%E5%BD%B9%E5%A0%B4",
+    "note": "国土地理院地名検索：東吉野村役場（ゲーム用停留所の代表位置。実在停留所ではない）"
+  },
+  {
+    "id": 73,
+    "name": "イオンモール大和郡山",
+    "lon": 135.7996941,
+    "lat": 34.6510685,
+    "source": "https://yamatokoriyama.aeonmall.jp/access",
+    "note": "公式アクセス地図中心"
+  },
+  {
+    "id": 74,
+    "name": "イオンモール橿原",
+    "lon": 135.7633996,
+    "lat": 34.50551335,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E6%A9%BF%E5%8E%9F%E5%86%85%E9%83%B5%E4%BE%BF%E5%B1%80",
+    "note": "国土地理院地名検索：イオンモール橿原内郵便局"
+  },
+  {
+    "id": 75,
+    "name": "ならファミリー",
+    "lon": 135.7841012,
+    "lat": 34.6948435,
+    "source": "https://narafa.jp/access/",
+    "note": "公式アクセス地図中心"
+  },
+  {
+    "id": 76,
+    "name": "ミ・ナーラ",
+    "lon": 135.7999112,
+    "lat": 34.6850351,
+    "source": "https://www.mina-ra.com/access/",
+    "note": "公式アクセス地図中心"
+  },
+  {
+    "id": 77,
+    "name": "生駒山上遊園地",
+    "lon": 135.6804754,
+    "lat": 34.6822059,
+    "source": "https://www.ikomasanjou.com/access/",
+    "note": "生駒山上駅を代表地点"
+  },
+  {
+    "id": 78,
+    "name": "馬見丘陵公園",
+    "lon": 135.738463,
+    "lat": 34.56166488,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%A6%AC%E8%A6%8B%E4%B8%98%E9%99%B5%E5%85%AC%E5%9C%92",
+    "note": "国土地理院地名検索：馬見丘陵公園"
+  },
+  {
+    "id": 79,
+    "name": "十津川温泉",
+    "lon": 135.7695106,
+    "lat": 33.94407897,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%8D%81%E6%B4%A5%E5%B7%9D%E6%B8%A9%E6%B3%89",
+    "note": "国土地理院地名検索：十津川温泉"
+  },
+  {
+    "id": 80,
+    "name": "曽爾高原",
+    "lon": 136.1642852,
+    "lat": 34.5209042,
+    "source": "https://www.visitnara.jp/venues/A00529/",
+    "note": "公式観光サイトの地図中心"
+  },
+  {
+    "id": 105,
+    "name": "郡山城",
+    "lon": 135.777878401111,
+    "lat": 34.6525050666667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%83%A1%E5%B1%B1%E5%9F%8E%E8%B7%A1",
+    "note": "国土地理院地名検索：郡山城跡"
+  },
+  {
+    "id": 106,
+    "name": "ならまち",
+    "lon": 135.8302904,
+    "lat": 34.6755434,
+    "source": "https://narashikanko.or.jp/feature/naramachi",
+    "note": "元興寺町をエリア代表地点"
+  },
+  {
+    "id": 107,
+    "name": "大台ヶ原",
+    "lon": 136.09801121,
+    "lat": 34.1801033022222,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E5%8F%B0%E3%83%B6%E5%8E%9F%E3%83%93%E3%82%B8%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC",
+    "note": "国土地理院地名検索：大台ヶ原ビジターセンター"
+  },
+  {
+    "id": 108,
+    "name": "興福寺",
+    "lon": 135.831188890833,
+    "lat": 34.6835106780556,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E8%88%88%E7%A6%8F%E5%AF%BA",
+    "note": "国土地理院地名検索：興福寺"
+  },
+  {
+    "id": 109,
+    "name": "キトラ古墳",
+    "lon": 135.805232638889,
+    "lat": 34.4508175,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E3%82%AD%E3%83%88%E3%83%A9%E5%8F%A4%E5%A2%B3%EF%BC%88%E7%89%B9%EF%BC%89",
+    "note": "国土地理院地名検索：キトラ古墳（特）"
+  },
+  {
+    "id": 110,
+    "name": "高松塚古墳",
+    "lon": 135.806640111111,
+    "lat": 34.4622782777778,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E9%AB%98%E6%9D%BE%E5%A1%9A%E5%8F%A4%E5%A2%B3%28%E7%89%B9%29",
+    "note": "国土地理院地名検索：高松塚古墳(特)"
+  },
+  {
+    "id": 111,
+    "name": "月ヶ瀬温泉",
+    "lon": 136.0471948,
+    "lat": 34.7141483,
+    "source": "https://narashikanko.or.jp/spot/detail_10119.html",
+    "note": "奈良市観光協会公式ページの地図座標"
+  },
+  {
+    "id": 112,
+    "name": "東大寺二月堂",
+    "lon": 135.844567833333,
+    "lat": 34.6893264166667,
+    "source": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E4%BA%8C%E6%9C%88%E5%A0%82",
+    "note": "国土地理院地名検索：二月堂"
+  }
+]

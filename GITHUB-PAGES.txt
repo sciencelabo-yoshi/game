@@ -1,0 +1,14 @@
+GitHub Pages用パッケージ
+
+入口ファイルを index.html に変更しました。ゲーム内容はv47と同じです。
+展開したフォルダの「中身」を公開先へ置いてください。
+
+index.html
+nara-assets/
+
+index.html と nara-assets フォルダは同じ階層に置きます。
+画像・CSS・JavaScriptは相対パスのため、リポジトリ名付きのURLでも参照できます。
+ローカルで遊ぶ場合も index.html を開いてください。
+以前のREADMEにある nara-tabi.html は index.html に読み替えてください。
+
+公開URLが変わると、従来のローカルファイルや別URLのセーブは自動では引き継がれません。
